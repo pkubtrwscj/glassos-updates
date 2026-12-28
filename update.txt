@@ -1,5 +1,5 @@
 versionCode=18
 versionName=0.18.0
 apkUrl=https://raw.githubusercontent.com/pkubtrwscj/glassos-updates/main/GlassOS-latest-debug.apk
-sha256=b6b7a79dee74fab8a1c933c8791a55d220b5a0e04b696f8afbe17af311ac8087
-sizeBytes=9013973
+sha256=d69b16f3689e8bd6c1354258fad472ab6be6509649f30e13425849bdb9f37722
+sizeBytes=9015441
